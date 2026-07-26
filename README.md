@@ -5,7 +5,8 @@
 This project analyses the Netflix Titles dataset using Python, Plotly, and Streamlit to uncover trends in Netflix's content library. The dashboard provides interactive visualizations that explore content growth, global distribution, genres, audience ratings, and production patterns.
 
 The project was developed as part of the **Data Visualization Final Project**.
-
+## Live Dashboard
+https://mvg9frwuv7ztausmdmxuca.streamlit.app/
 ---
 
 # 📊 Objectives
